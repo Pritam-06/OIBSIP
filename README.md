@@ -34,10 +34,11 @@ Tools and Libraries
 Repository Structure
 Each task has its own folder containing its Jupyter Notebook, a task-specific README.md, and any relevant dataset or output files.
 OIBSIP/
-├── DataScience-Task1-IrisFlowerClassification/
 
-├── DataScience-Task2-UnemploymentAnalysis/
+DataScience-Task1-IrisFlowerClassification/
 
-├── DataScience-Task3-CarPricePrediction/
+DataScience-Task2-UnemploymentAnalysis/
 
-└── DataScience-Task5-SalesPrediction/
+DataScience-Task3-CarPricePrediction/
+
+DataScience-Task5-SalesPrediction/
